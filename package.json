@@ -1,0 +1,17 @@
+{
+  "name": "trapezoidal-rule-integration-ts",
+  "version": "0.1.0",
+  "description": "Integrates sampled data over unevenly spaced points with the trapezoidal rule.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {}
+}
